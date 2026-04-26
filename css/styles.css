@@ -1,0 +1,332 @@
+/********** GREEK GEEK **********/
+
+/* ---------- GLOBAL STYLES ---------- */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background-color: #f4f1ea;
+  color: #222;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+h1,
+h2 {
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ---------- HEADER / HERO IMAGE ---------- */
+header {
+  width: 100%;
+}
+
+header img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* ---------- NAVIGATION ---------- */
+nav {
+  background-color: #222;
+}
+
+#menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+}
+
+#menu li {
+  margin: 0;
+}
+
+#menu a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+#menu a:hover {
+  background-color: #444;
+}
+
+#hamburger {
+  display: none;
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+
+/* ---------- SKIP TO CONTENT LINK ---------- */
+.skip-link {
+  position: static;
+  display: block;
+  margin: 10px;
+  background: #222;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+  border-radius: 5px;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  outline: 3px solid #555;
+}
+
+
+/* ---------- PAGE INTRO ---------- */
+.page-intro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.page-intro h1 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+
+.page-intro p {
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.7;
+  font-size: 1rem;
+}
+
+
+/* ---------- CONTENT CARDS ---------- */
+.god-card {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-bottom: 35px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.god-card h2 {
+  margin-top: 0;
+  color: #3c2f1b;
+  font-size: 1.8em;
+}
+
+.god-card p {
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+
+/* ---------- FIGURES / IMAGES ---------- */
+.gods {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.gods img {
+  width: 100%;
+  max-width: 380px;
+  height: 280px;
+  object-fit: contain;
+  background-color: #eee;
+  display: block;
+  margin: 0 auto;
+  border-radius: 10px;
+}
+
+.gods figcaption {
+  margin-top: 10px;
+  font-size: 0.95em;
+  font-style: italic;
+  line-height: 1.5;
+  color: #444;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+/* ---------- VIDEO ---------- */
+.video-container {
+  text-align: center;
+  margin-top: 20px;
+}
+
+#trailer {
+  max-width: 700px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+#trailer video {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+#trailer figcaption {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+
+/* ---------- TABLE ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+caption {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #222;
+  color: white;
+}
+
+
+/* ---------- FORM ---------- */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+select,
+textarea {
+  padding: 10px;
+  font-family: 'Montserrat', sans-serif;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+}
+
+input[type="submit"] {
+  background-color: #222;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #444;
+}
+
+
+/* ---------- CSS GRID LAYOUT ---------- */
+.grid-layout {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.grid-layout div {
+  background-color: #f4f1ea;
+  padding: 20px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+
+/* ---------- FOOTER ---------- */
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 25px 15px;
+}
+
+footer p {
+  margin: 8px 0;
+  font-size: 0.9em;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+#Logo {
+  width: 120px;
+  max-width: 40%;
+  display: block;
+  margin: 15px auto 0;
+}
+
+
+/* ---------- MOBILE / RESPONSIVE STYLES ---------- */
+@media (max-width: 768px) {
+  #hamburger {
+    display: block;
+    width: 100%;
+    text-align: left;
+  }
+
+  #menu {
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    width: 100%;
+  }
+
+  #menu.show {
+    display: flex;
+  }
+
+  #menu li {
+    width: 100%;
+  }
+
+  .page-intro h1 {
+    font-size: 1.8em;
+  }
+
+  .god-card {
+    padding: 20px;
+  }
+
+  .gods img {
+    max-width: 100%;
+    height: 240px;
+  }
+
+  #trailer {
+    width: 90%;
+  }
+
+  .grid-layout {
+    grid-template-columns: 1fr;
+  }
+}
